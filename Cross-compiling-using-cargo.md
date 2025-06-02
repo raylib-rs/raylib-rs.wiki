@@ -8,7 +8,7 @@ You can cross compile with cargo like so:
 ## Required dependencies
 You will need various libx11 dependencies and mesa extracted to the sysroot as defined in the toolchain.cmake file:
 These dependencies can be downloaded at the [arch linux arm website](https://archlinuxarm.org/packages).
-```
+```cmake
 set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_PROCESSOR aarch64)
 
