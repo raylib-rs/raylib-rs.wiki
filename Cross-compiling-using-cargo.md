@@ -13,8 +13,8 @@ You will need `mingw-w64-gcc` installed
 ## x86-64-linux -> aarch-64-unknown-linux-gnu
 `cargo build --target aarch64-unknown-linux-gnu`
 
-## Required dependencies
-You will need various libx11 dependencies and mesa extracted to the sysroot as defined in the toolchain.cmake file:
+### Required dependencies
+To cross compile to `aarch64-unknown-linux-gnu`  will need various libx11 dependencies and mesa extracted to the sysroot as defined in the toolchain.cmake file:
 These dependencies can be downloaded at the [arch linux arm website](https://archlinuxarm.org/packages).
 ```cmake
 set(CMAKE_SYSTEM_NAME Linux)
