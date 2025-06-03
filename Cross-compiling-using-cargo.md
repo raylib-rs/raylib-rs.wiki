@@ -1,8 +1,16 @@
 # Cargo target
 This example focuses on cross compiling to `arrch64-unknown-linux-gnu` but it can be adapted to other architectures/systems
+You can cross compile with cargo.
 
-You can cross compile with cargo like so:
+## Linux -> Windows
+`cargo build --target x86_64-pc-windows-gnu`
 
+You will need `mingw-w64-gcc` installed
+
+## Windows -> Linux
+`cargo build --target x86_64-unknown-linux-gnu`
+
+## x86-64-linux -> aarch-64-unknown-linux-gnu
 `cargo build --target aarch64-unknown-linux-gnu`
 
 ## Required dependencies
